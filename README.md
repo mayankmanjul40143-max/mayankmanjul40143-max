@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi there, I'm Manjul Mayank Shukla
 
-<!--
-**mayankmanjul40143-max/mayankmanjul40143-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student at Shri Ramswaroop Memorial College of Engineering and Management  
+💻 Java Backend Developer | Full Stack Web Developer  
+🚀 Actively building Spring Boot + MongoDB based web apps  
+🌱 Learning: REST APIs, GitHub, UI/UX Design, Postman  
+📬 Reach me at: mayankmanjul40143@gmail.com  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+
+- 💻 Languages: Java, HTML, CSS, JavaScript  
+- 🌐 Backend: Spring Boot, REST APIs  
+- 🛢 Database: MongoDB, MySQL  
+- 🛠 Tools: Git, GitHub, Postman, VS Code  
+
+---
+
+## 📌 Highlight Projects
+
+### 🔹 Dynamic Pricing System (Admin Panel)  
+- Spring Boot + MongoDB based backend  
+- Responsive frontend using HTML/CSS/JS  
+- Features: Admin login, product CRUD, OTP-based password reset  
+- [Upload coming soon...]
+
+---
+
+## 📈 GitHub Stats (Coming Soon)
+Working on uploading more contributions & projects!
+
+---
+
+📍 Location: Shrawasti / Lucknow, India  
+🌐 Open to Internships & Freelance Projects
